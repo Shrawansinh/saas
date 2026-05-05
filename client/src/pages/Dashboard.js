@@ -9,7 +9,7 @@ import { useGetAnalyticsQuery } from '../features/analytics/analyticsSlice';
 import { logout } from '../features/auth/authSlice';
 import { useCreateTaskMutation, useDeleteTaskMutation, useGetTasksQuery, useUpdateTaskMutation } from '../features/tasks/tasksSlice';
 
-const socket = io('http://localhost:5000');
+const socket = io('https://saas-t8po.onrender.com/');
 
 const Dashboard = () => {
   const dispatch = useDispatch();
